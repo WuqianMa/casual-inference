@@ -1,0 +1,52 @@
+state,state_name,rec_legal_date,rec_legal_year,rec_treat_year,med_legal_year,note
+AL,Alabama,,,,2021,medical only (2021)
+AK,Alaska,2015-02-24,2015,2015,1998,Measure 2 (2014); effective Feb 2015
+AZ,Arizona,2020-11-30,2020,2021,2010,Prop 207; effective Nov 30 2020 (after 2019 sample end)
+AR,Arkansas,,,,2016,medical only
+CA,California,2016-11-09,2016,2017,1996,Prop 64; possession immediately legal; sales 2018
+CO,Colorado,2012-12-10,2012,2013,2000,Amendment 64; landmark case
+CT,Connecticut,2021-07-01,2021,2022,2012,after sample end
+DE,Delaware,2023-04-23,2023,2023,2011,after sample end
+FL,Florida,,,,2016,medical only
+GA,Georgia,,,,,no rec/med
+HI,Hawaii,,,,2000,medical only
+ID,Idaho,,,,,no rec/med (CBD limited)
+IL,Illinois,2020-01-01,2020,2020,2014,after sample end
+IN,Indiana,,,,,no rec/med
+IA,Iowa,,,,2014,low-THC only
+KS,Kansas,,,,,no rec/med
+KY,Kentucky,,,,2023,CBD/limited medical
+LA,Louisiana,,,,2016,medical only
+ME,Maine,2017-01-30,2017,2017,1999,Question 1 (2016)
+MD,Maryland,2023-07-01,2023,2023,2014,after sample end
+MA,Massachusetts,2016-12-15,2016,2017,2012,Question 4
+MI,Michigan,2018-12-06,2018,2019,2008,Proposal 1; effective Dec 2018
+MN,Minnesota,2023-08-01,2023,2023,2014,after sample end
+MS,Mississippi,,,,2022,medical only
+MO,Missouri,2022-12-08,2022,2023,2018,after sample end
+MT,Montana,2021-01-01,2021,2021,2004,after sample end
+NE,Nebraska,,,,,no rec/med
+NV,Nevada,2017-01-01,2017,2017,2000,Question 2 (2016)
+NH,New Hampshire,,,,2013,decrim 2017; medical only
+NJ,New Jersey,2021-02-22,2021,2021,2010,after sample end
+NM,New Mexico,2021-06-29,2021,2021,2007,after sample end
+NY,New York,2021-03-31,2021,2021,2014,after sample end
+NC,North Carolina,,,,,no rec/med
+ND,North Dakota,,,,2016,medical only
+OH,Ohio,2023-12-07,2023,2024,2016,after sample end
+OK,Oklahoma,,,,2018,medical only
+OR,Oregon,2015-07-01,2015,2015,1998,Measure 91 (2014)
+PA,Pennsylvania,,,,2016,medical only
+RI,Rhode Island,2022-05-25,2022,2022,2006,after sample end
+SC,South Carolina,,,,,no rec/med
+SD,South Dakota,,,,2020,rec overturned by court 2021
+TN,Tennessee,,,,,no rec/med
+TX,Texas,,,,2015,low-THC only
+UT,Utah,,,,2018,medical only
+VT,Vermont,2018-07-01,2018,2018,2004,Act 86; possession only (no commercial sales until 2022)
+VA,Virginia,2021-07-01,2021,2021,2020,after sample end
+WA,Washington,2012-12-06,2012,2013,1998,Initiative 502
+WV,West Virginia,,,,2017,medical only
+WI,Wisconsin,,,,,no rec/med
+WY,Wyoming,,,,,no rec/med
+DC,District of Columbia,2015-02-26,2015,2015,2010,Initiative 71; not a state
